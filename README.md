@@ -1,32 +1,36 @@
 # Hi, I'm Aliza Sajid 👋
 
-I'm a Software Engineering student at Virtual University, currently in my third semester.
+🎓 Software Engineering student
 
-I'm building my programming foundations through C++ and developing my understanding of software engineering principles, problem-solving, and practical application development.
+💻 Currently learning C++ and programming fundamentals
 
-My long-term technical interests are **Backend Development, Software Integration, and Backend Automation**.
+🎯 Interested in Backend Development, APIs, Software Integration, and Automation
 
-## Currently Learning
+## About Me
 
-- C++ programming and problem-solving
-- Object-oriented programming fundamentals
-- Data structures and algorithms
-- Software design and development fundamentals
-- Git and GitHub workflows
+I'm a Software Engineering student focused on building a strong programming foundation and developing practical software engineering skills.
 
-## Technical Interests
-
-- Backend application development
-- REST APIs and software integration
-- Database systems and SQL
-- Backend automation and workflow design
+I'm learning through coursework, programming exercises, and hands-on projects. My goal is to become capable of designing, building, debugging, and improving software independently.
 
 ## Current Focus
 
-Building a strong foundation in programming and gradually applying what I learn through independent software projects.
+- C++ programming fundamentals
+- Problem-solving and Data Structures
+- Git and GitHub
+- Building practical projects
+- Developing toward Backend Development
 
-I believe in understanding the code I write, documenting my work, and improving through practical implementation.
+## Long-Term Interests
 
-## Connect With Me
+- Backend Development
+- APIs and Software Integration
+- Databases
+- Automation and Workflow Development
 
-- LinkedIn: [www.linkedin.com/in/aliza-sajid8]
+## Learning Philosophy
+
+I believe in learning by building, understanding the code I write, and improving through practice and feedback.
+
+---
+
+*This profile will grow alongside my skills and projects.*
